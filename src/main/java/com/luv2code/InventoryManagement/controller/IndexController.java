@@ -8,8 +8,8 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.servlet.ModelAndView;
 
-import com.luv2code.InventoryManagement.dto.OrderHeaderDTO;
-import com.luv2code.InventoryManagement.service.OrderHeaderService;
+import com.luv2code.InventoryManagement.order.dto.OrderHeaderDTO;
+import com.luv2code.InventoryManagement.order.service.OrderHeaderService;
 
 @Controller
 @RequestMapping("/")
